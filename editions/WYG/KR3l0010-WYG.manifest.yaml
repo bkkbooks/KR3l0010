@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR3l0010/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3l0010/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大唐傳載
+  date: '2015-08-24 23:36:58.185758'
+  source:
+    repository: kanripo
+    path: KR3l0010
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3l0010_000-WYG.yaml, hash: 'sha256:ffa80b59e41b546059d239dc4f3b70d103f8c704a28362339a2beeca0b02cb18'}
+  - {seq: 1, filename: KR3l0010_001-WYG.yaml, hash: 'sha256:bca285d3635ae921c113b22c6d37c83e352eeb2352f0a5f12b444b1b05895524'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3l0010_000-WYG.markers.yaml, hash: 'sha256:0072419435690325addfc4b15ad759ff0fd8064862ee92ab76041932fdeb58a5'}
+  - {seq: 1, role: markers, filename: assets/KR3l0010_001-WYG.markers.yaml, hash: 'sha256:2fab283d38453b50126c2eba550cb291dd20c6a88b90c4ecb9a33516c95ba84f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3l0010_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 287
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3l0010_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 7257
+  label: 大唐傳載
+  type: section
+  level: 1
+hash: sha256:ba80d5691fda706d70b51f73318c09cfaa0ca73be25505d5621e128eea5d9edd
