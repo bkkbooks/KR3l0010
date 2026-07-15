@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3l0010/v1
 canonical_location: https://kanripo.org/bkk/KR3l0010/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大唐傳載
   date: '2015-08-24 23:36:58.185758'
@@ -20,11 +20,11 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3l0010_000.yaml, hash: 'sha256:b7f3f44eecb63f8c2cb752a6750bb7c6812963e6580149995f5376c482b363e1'}
-  - {seq: 1, filename: KR3l0010_001.yaml, hash: 'sha256:0ecf772aa00de1ddd02ed9125f8b5bbef09f8ad2e5aba08d163997825378b1eb'}
+  - {seq: 0, filename: KR3l0010_000.yaml, hash: 'sha256:8ab5fd4373c5e33131466eca9abe727e80e1ff72a8a294cc277308730ff0210d'}
+  - {seq: 1, filename: KR3l0010_001.yaml, hash: 'sha256:210bae5aae579d143eb4ec6204901e7dacbedd73a6a2df5efe13390f0ff1062a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0010_000.markers.yaml, hash: 'sha256:23a0145dabbcc4768c62df9d907f39cdc54977a49ed1eb33f55bb5852587d338'}
-  - {seq: 1, role: markers, filename: assets/KR3l0010_001.markers.yaml, hash: 'sha256:5ff7d3136a057849cdb05996247e11dfcc095626b68052b72b88a151d386cff4'}
+  - {seq: 0, role: markers, filename: assets/KR3l0010_000.markers.yaml, hash: 'sha256:30efbbf83348611dc863b747e1531e5e8889622e3025c948f373566872c33b4c'}
+  - {seq: 1, role: markers, filename: assets/KR3l0010_001.markers.yaml, hash: 'sha256:1e6f2e512618c7e8ea3924d10e80abc398165630f39f1985e45d19dbd021e4c1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,4 +46,7 @@ table_of_contents:
   label: 大唐傳載
   type: section
   level: 1
-hash: sha256:deca03678624f7a8efa4fee4ae52aa5d51bd85157b1340c911fba62503e9f377
+hash: sha256:69db187eb4d3072610f755f13cc09120618d9efa8cac9192a0ba6c91350e2dc2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
