@@ -23,7 +23,7 @@ assets:
   - {seq: 0, filename: KR3l0010_000.yaml, hash: 'sha256:8ab5fd4373c5e33131466eca9abe727e80e1ff72a8a294cc277308730ff0210d'}
   - {seq: 1, filename: KR3l0010_001.yaml, hash: 'sha256:210bae5aae579d143eb4ec6204901e7dacbedd73a6a2df5efe13390f0ff1062a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0010_000.markers.yaml, hash: 'sha256:30efbbf83348611dc863b747e1531e5e8889622e3025c948f373566872c33b4c'}
+  - {seq: 0, role: markers, filename: assets/KR3l0010_000.markers.yaml, hash: 'sha256:f48c7265dbf2207ea96603ee02edeb7dff5bec13d610927a52cb40fb6d84b681'}
   - {seq: 1, role: markers, filename: assets/KR3l0010_001.markers.yaml, hash: 'sha256:1e6f2e512618c7e8ea3924d10e80abc398165630f39f1985e45d19dbd021e4c1'}
 table_of_contents:
 - ref:
@@ -46,7 +46,7 @@ table_of_contents:
   label: 大唐傳載
   type: section
   level: 1
-hash: sha256:69db187eb4d3072610f755f13cc09120618d9efa8cac9192a0ba6c91350e2dc2
+hash: sha256:95068ee1d46944bd029d8d13993d0bb9dab8f2331e56704c46c9114af300a1ae
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

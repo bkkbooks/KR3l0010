@@ -20,7 +20,7 @@ assets:
   - {seq: 0, filename: KR3l0010_000-WYG.yaml, hash: 'sha256:ffa80b59e41b546059d239dc4f3b70d103f8c704a28362339a2beeca0b02cb18'}
   - {seq: 1, filename: KR3l0010_001-WYG.yaml, hash: 'sha256:bca285d3635ae921c113b22c6d37c83e352eeb2352f0a5f12b444b1b05895524'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0010_000-WYG.markers.yaml, hash: 'sha256:0072419435690325addfc4b15ad759ff0fd8064862ee92ab76041932fdeb58a5'}
+  - {seq: 0, role: markers, filename: assets/KR3l0010_000-WYG.markers.yaml, hash: 'sha256:ee4da5753ee543fe80ee56533fc1ad09154e39a86e4fc68ece312500e449f635'}
   - {seq: 1, role: markers, filename: assets/KR3l0010_001-WYG.markers.yaml, hash: 'sha256:2fab283d38453b50126c2eba550cb291dd20c6a88b90c4ecb9a33516c95ba84f'}
 table_of_contents:
 - ref:
@@ -43,4 +43,4 @@ table_of_contents:
   label: 大唐傳載
   type: section
   level: 1
-hash: sha256:ba80d5691fda706d70b51f73318c09cfaa0ca73be25505d5621e128eea5d9edd
+hash: sha256:1550706b0e00224658434182cb8b651aaad1f7ab7a5e26579ed94fdba008f065
